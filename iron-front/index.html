@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0b0e14"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
+<title>IRON FRONT</title><link rel="stylesheet" href="style.css?v=1"></head>
+<body>
+<div id="stage"><canvas id="cv" width="480" height="270"></canvas></div>
+<div id="touch">
+ <div class="tb" data-k="left" id="t_left"></div><div class="tb" data-k="right" id="t_right"></div><div class="tb" data-k="down" id="t_down"></div>
+ <div class="tb" data-k="jump" id="t_jump"></div><div class="tb big" data-k="shoot" id="t_shoot"></div><div class="tb" data-k="grenade" id="t_grenade"></div>
+ <div class="tb" data-k="aim" id="t_aim"></div><div class="tb" data-k="switch" id="t_switch"></div><div class="tb" data-k="special" id="t_special"></div><div class="tb small" data-k="pause" id="t_pause"></div>
+</div>
+<div id="loading" class="scr show"><h1>IRON FRONT</h1><p id="ltxt">LOADING ASSETS 0%</p></div>
+<div id="menu" class="scr"><h1>IRON FRONT</h1><p class="sub">RUN &amp; GUN ARCADE</p>
+ <div class="col"><button class="btn" data-act="campaign">CAMPAIGN</button><button class="btn" data-act="missions">MISSION SELECT</button><button class="btn" data-act="survival">SURVIVAL</button><button class="btn" data-act="rush">BOSS RUSH</button><button class="btn" data-act="arcade">ARCADE</button><div class="row"><button class="btn sm" data-act="settings">SETTINGS</button><button class="btn sm" data-act="help">CONTROLS</button></div></div>
+ <p id="hi" class="small"></p></div>
+<div id="missions" class="scr"><h2>MISSION SELECT</h2><div id="mgrid"></div><button class="btn sm" data-act="back">BACK</button></div>
+<div id="settings" class="scr"><h2>SETTINGS</h2><div class="form">
+ <label>SFX <input type="range" id="s_sfx" min="0" max="1" step=".05"></label><label>MUSIC <input type="range" id="s_mus" min="0" max="1" step=".05"></label>
+ <label>MUTE <input type="checkbox" id="s_mute"></label><label>HUD SCALE <input type="range" id="s_hud" min=".6" max="1.5" step=".05"></label>
+ <label>TOUCH CONTROLS <select id="s_touch"><option value="auto">AUTO</option><option value="on">ON</option><option value="off">OFF</option></select></label>
+ <label>DIFFICULTY <select id="s_diff"><option value="0">EASY</option><option value="1">NORMAL</option><option value="2">HARD</option></select></label></div>
+ <button class="btn sm" data-act="back">BACK</button></div>
+<div id="help" class="scr"><h2>CONTROLS</h2><div class="form small"><p>A/D or ARROWS: move &nbsp; W/UP: aim up &nbsp; S/DOWN: crouch (+direction = roll)</p><p>SPACE: jump (double jump) &nbsp; J: shoot &nbsp; K: grenade</p><p>Q: switch weapon &nbsp; L: airstrike / exit vehicle &nbsp; ESC: pause</p><p>Touch a parked vehicle to board it. Heli: JUMP = up, CROUCH = down. Grenade key = vehicle secondary weapon.</p><p>Hit bosses on their weak points for extra damage. Secrets hide behind weak walls.</p></div><button class="btn sm" data-act="back">BACK</button></div>
+<div id="pause" class="scr"><h2>PAUSED</h2><div class="col"><button class="btn" data-act="resume">RESUME</button><button class="btn" data-act="restart">RESTART MISSION</button><button class="btn" data-act="settings">SETTINGS</button><button class="btn" data-act="quit">QUIT TO MENU</button></div></div>
+<div id="over" class="scr"><img id="over_img" alt="GAME OVER"><p id="over_txt"></p><div class="col"><button class="btn" data-act="retry">RETRY</button><button class="btn" data-act="quit">MENU</button></div></div>
+<div id="clear" class="scr"><img id="clear_img" alt="MISSION COMPLETE"><p id="clear_txt"></p><div class="col"><button class="btn" data-act="next">NEXT</button><button class="btn" data-act="quit">MENU</button></div></div>
+<div id="rotate"><p>ROTATE YOUR DEVICE<br>TO LANDSCAPE</p></div>
+<script type="module" src="js/main.js?v=1"></script>
+</body></html>
